@@ -1,0 +1,23 @@
+body{font-family: sans-serif;
+padding: 20px;}
+
+.container{display: grid;
+grid-template-columns: ;
+gap: 10px;
+background-color: rgb(124, 124, 124);
+padding: 10px;}
+/* 
+.item{background-color: rgb(138, 255, 20);
+color: white;
+padding: 20px;
+text-align: center;
+font-size: 18px;}
+
+.item1{grid-column: 1/4;} */
+
+.phote img {width: 350px;
+height: 350px;
+padding: 10px;
+margin-left: 100px; 
+grid-column: auto;
+}
